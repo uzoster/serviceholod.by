@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:serviceholod.by)",
+      "Bash(curl -s \"https://serviceholod.by/\")",
+      "Bash(curl -s \"https://serviceholod.by/wp-content/litespeed/css/4395fffca78f1195386755262f99a336.css?ver=cdf3f\")"
+    ]
+  }
+}
